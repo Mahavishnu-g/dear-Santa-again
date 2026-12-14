@@ -71,4 +71,4 @@ The numbers come from the hackathon's facts card. They're assumptions, not real 
 
 ---
 
-<sub>Built with Claude: I set the brief and made the calls, and Claude's agents did most of the research, art and code. All letters and kids are made up. One file, no build. Open <code>index.html</code>.</sub>
+<sub>Built with Claude: I set the brief and made the calls, and Claude's agents did most of the research (that I read and verified, ex. GDPR legislation), art and code. All letters and kids are made up. One file, no build. Open <code>index.html</code>.</sub>
